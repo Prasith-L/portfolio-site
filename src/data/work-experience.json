@@ -1,0 +1,73 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "companyName": "Refinitiv Software (Thailand) Ltd.",
+      "jobPosition": "Software Engineer",
+      "startYear": 2022,
+      "startMonth": "Sep",
+      "endYear": 2024,
+      "endMonth": "Jun",
+      "JobDetail": [
+        "Debug, Maintain, and implement UI for the \"Refinitiv Workspace\" product according to UX/UI Design,",
+        " using Element Framework (https://ui.refinitiv.com) and Typescript for coding."
+      ]
+    },
+    {
+      "id": 2,
+      "companyName": "Digital Ventures Co. Ltd.",
+      "jobPosition": " Development Analyst",
+      "startYear": 2022,
+      "startMonth": "Apr",
+      "endYear": 2022,
+      "endMonth": "Jul",
+      "JobDetail": [
+        "Debug and Maintain the procurement system, and develop UX/UI to match the Design, using React Typescript for coding."
+      ]
+    },
+    {
+      "id": 3,
+      "companyName": "SCG Packaging Public Co. Ltd.",
+      "jobPosition": "Frontend Developer",
+      "startYear": 2021,
+      "startMonth": "Mar",
+      "endYear": 2022,
+      "endMonth": "Apr",
+      "JobDetail": [
+        "Collaborate with backend developer to develop a Dashboard system for materials management in packaging production,",
+        " and develop UI to align with the existing Window Application used by the department,",
+        " using HTML, SCSS, UIKit Framework and Vue.js for component creation and UI development."
+      ]
+    },
+    {
+      "id": 4,
+      "companyName": "TISCO Bank Public co. Ltd.",
+      "jobPosition": "Frontend Developer",
+      "startYear": 2017,
+      "startMonth": "Sep",
+      "endYear": 2021,
+      "endMonth": "Jan",
+      "JobDetail": [
+        "Collaborate with senior developer to develop AEM CMS Widgets and UI",
+        " in accordance with assigned UX/UI Design for bank’s website creation",
+        " using JSP, Vue.js for Widget creation and HTML, SCSS, UIKit Framework for UI development.",
+        " / [Side project] Collaborate with developers from other team to develop web form for customer",
+        " to calculate financial data using Angular 8 for UI development."
+      ]
+    },
+    {
+      "id": 5,
+      "companyName": "Softdebut Co. Ltd",
+      "jobPosition": "Frontend Developer",
+      "startYear": 2016,
+      "startMonth": "Apr",
+      "endYear": 2017,
+      "endMonth": "Apr",
+      "JobDetail": [
+        "Collaborate with senior developer to develop Kentico CMS Widgets and UI",
+        " in accordance with assigned UX/UI Design",
+        " using HTML, CSS, Bootstrap 3, and JQuery for UI development"
+      ]
+    }
+  ]
+}
